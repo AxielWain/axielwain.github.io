@@ -6,7 +6,7 @@ description = "While searching for a way to make games for muOS for RG35xx h, I 
 
 Hello! I have a new update today after like... Three months? Oh well.
 
-Last post, when talking about [Mento Rin Editor](@/projects/mento-rin-editor.md#what-s-next) I mentioned that I was preparing a project to help my brother get some practice. While there was an agreement, I was not able to find a lawyer under the allocated budget for the project, so, unfortunately, I had to cancel that.
+Last post, when talking about [Mento Rin Editor](@/posts/mentorin-project.md#what-s-next) I mentioned that I was preparing a project to help my brother get some practice. While there was an agreement, I was not able to find a lawyer under the allocated budget for the project, so, unfortunately, I had to cancel that.
 
 I advanced a little with the web cart mini games, but I was growing frustrated with the experience.
 
