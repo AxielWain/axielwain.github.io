@@ -1,10 +1,10 @@
-base_url = "https://axwain.github.io"
+base_url = "https://axielwain.github.io"
 
 compile_sass = true
 
 build_search_index = true
 
-author = "AXwain"
+author = "AxielWain"
 
 generate_feeds = true
 
